@@ -1,0 +1,31 @@
+Day,Phase,Module,Topic,Skill_Level,Duration_Min,Learning_Objective,Practice_Task,Assignment,Resource_Link
+1,Learning,Java Foundations,Java Overview,Beginner,45,Understand Java architecture,Install JDK and run Hello World,Setup JDK and IDE,https://www.oracle.com/java/
+2,Learning,Java Foundations,IDE Setup,Beginner,50,Setup IntelliJ and run program,Write multiple Hello programs,Create 3 basic programs,https://www.w3schools.com/java/
+3,Learning,Core Basics,Variables & Data Types,Beginner,55,Understand primitive data types,Simple arithmetic programs,Declare all primitive types,https://www.w3schools.com/java/java_variables.asp
+4,Learning,Core Basics,Operators,Beginner,40,Master arithmetic & logical operators,Build calculator,Create calculator app,https://www.w3schools.com/java/java_operators.asp
+5,Learning,Control Flow,Conditional Statements,Beginner,50,Decision making in Java,Grade calculator,Create grading system,https://www.w3schools.com/java/java_conditions.asp
+6,Learning,Control Flow,Loops,Beginner,60,Iteration & patterns,Pattern printing,Multiplication tables,https://www.w3schools.com/java/java_while_loop.asp
+7,Learning,Methods,Methods & Parameters,Intermediate,45,Reusable functions,Utility methods,Student marks analyzer,https://www.w3schools.com/java/java_methods.asp
+8,Learning,OOP,Classes & Objects,Intermediate,55,Real-world modeling,Student class design,Build student class,https://www.w3schools.com/java/java_classes.asp
+9,Learning,OOP,Encapsulation,Intermediate,40,Secure data handling,Bank account class,Implement getters/setters,https://www.w3schools.com/java/java_encapsulation.asp
+10,Learning,OOP,Inheritance,Intermediate,50,Code reuse,Employee hierarchy,Parent-child classes,https://www.w3schools.com/java/java_inheritance.asp
+11,Learning,OOP,Polymorphism,Intermediate,45,Dynamic behavior,Shape example,Override methods,https://www.w3schools.com/java/java_polymorphism.asp
+12,Learning,OOP,Abstraction,Intermediate,55,Abstract modeling,Payment gateway design,Implement abstract class,https://www.w3schools.com/java/java_abstract.asp
+13,Learning,Exception Handling,Try-Catch,Intermediate,50,Error handling,Custom exception program,Create custom exception,https://www.w3schools.com/java/java_try_catch.asp
+14,Learning,Collections,ArrayList,Intermediate,45,Dynamic collections,Student list app,Use ArrayList in app,https://www.javatpoint.com/collections-in-java
+15,Learning,Collections,Set & Map,Intermediate,60,Efficient storage,Employee map app,Use HashMap,https://www.javatpoint.com/collections-in-java
+16,Learning,File Handling,Files,Intermediate,50,Persistent storage,File reader/writer,Save data to file,https://www.javatpoint.com/java-file-handling
+17,Learning,Multithreading,Threads,Advanced,55,Concurrent execution,Thread counter,Create multiple threads,https://www.javatpoint.com/multithreading-in-java
+18,Learning,Java 8,Lambda Expressions,Advanced,45,Functional programming,Lambda practice,Use lambda filters,https://www.baeldung.com/java-8-lambda-expressions
+19,Learning,Java 8,Streams API,Advanced,60,Stream data processing,Stream programs,Filter collections,https://www.baeldung.com/java-8-streams
+20,Learning,JDBC,Database Connectivity,Advanced,70,Connect Java to MySQL,CRUD app,Database CRUD,https://www.javatpoint.com/java-jdbc
+21,Learning,Mini Project,Project Planning,Intermediate,40,Architecture design,Design document,Prepare UML,https://roadmap.sh/java
+22,Learning,Mini Project,Student Management System,Advanced,90,End-to-end coding,Complete mini project,Working mini app,https://www.baeldung.com/java-8-streams
+23,Learning,Final Project Setup,Project Structure,Advanced,60,Industry structure,Setup skeleton,Prepare repo,https://spring.io/projects/spring-boot
+24,Learning,Final Project,Backend Logic,Advanced,90,Business logic,Feature build,Complete modules,https://www.baeldung.com/spring-boot-rest-api
+25,Learning,Final Project,Database Integration,Advanced,75,Full-stack integration,DB integration,Connect APIs,https://www.javatpoint.com/java-jdbc
+26,Learning,Final Project,Testing,Advanced,50,Debugging skills,Bug fixing,Write test cases,https://www.baeldung.com/junit-5
+27,Learning,Final Project,Optimization,Advanced,45,Performance tuning,Refactor code,Improve speed,https://www.baeldung.com/spring-boot-rest-api
+28,Learning,Career,Interview Preparation,Advanced,60,Interview readiness,Mock interview,Answer top 50 questions,https://www.baeldung.com/junit-5
+29,Learning,Career,Resume Building,Advanced,40,Professional resume,Resume draft,Finalize resume,https://maven.apache.org
+30,Learning,Career,Roadmap Planning,Advanced,45,Long-term roadmap,Create roadmap,Define next 6 months,https://roadmap.sh/java
